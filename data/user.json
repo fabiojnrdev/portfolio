@@ -19,7 +19,7 @@
       "label": "Projetos Em Destaque"
     },
     {
-      "value": "29",
+      "value": "32",
       "label": "Repositórios"
     }
   ],
@@ -181,19 +181,19 @@
       "items": [
         {
           "name": "Algoritmos",
-          "level": 85
+          "level": 100
         },
         {
           "name": "Estrutura de Dados",
-          "level": 75
+          "level": 100
         },
         {
           "name": "Lógica de Programação",
-          "level": 89.1
+          "level": 96
         },
         {
           "name": "POO",
-          "level": 77.2
+          "level": 92
         }
       ]
     },
@@ -202,15 +202,15 @@
       "items": [
         {
           "name": "Java",
-          "level": 79
+          "level": 86
         },
         {
           "name": "Machine Learning",
-          "level": 70
+          "level": 75
         },
         {
           "name": "Spring Boot",
-          "level": 65
+          "level": 80
         }
       ]
     }
@@ -229,7 +229,7 @@
     {
       "period": "2025 - em andamento",
       "title": "Ciência da Computação",
-      "org": "UniFAPI — 4º Período",
+      "org": "UniFAPI — 5º Período",
       "description": "Bacharel em Ciência da Computação pela UniFAPI (em andamento), com foco em fundamentos de computação, algoritmos, estruturas de dados, desenvolvimento de software e regras de negócio."
     },
     {
