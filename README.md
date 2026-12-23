@@ -1,8 +1,6 @@
 # Portfólio — Fábio Júnior (`fabiojnrdev`)
 
-Vitrine pessoal bilíngue (**PT-BR / EN**) focada em oportunidades de **estágio em Back-end e IA aplicada**, construída com HTML, CSS e JavaScript puros — sem frameworks e com conteúdo centralizado em `data/user.json`.
-
-🔗 **Demo ao vivo:** `https://fabiojnrdev.github.io/portfolio/` *(atualize se hospedar na Vercel ou domínio próprio)*
+Vitrine pessoal bilíngue (**PT-BR / EN**) focada em mostrar minha vitrine de trabalhos, construída com HTML, CSS e JavaScript puros — sem frameworks.
 
 ## Destaques
 - **Identidade visual leve e responsiva:** campo estelar e núcleo galáctico interativo em `<canvas>` com suporte a HiDPI (`devicePixelRatio`), respeito a `prefers-reduced-motion` e pausa automática quando fora da viewport.
