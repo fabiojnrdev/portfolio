@@ -23,66 +23,445 @@
       "label": "Repositórios"
     }
   ],
+  "email": "fabiojnr.dev@gmail.com",
+  "cvUrl": "",
+  "formEndpoint": "",
   "social": {
-    "instagram": "https://instagram.com/fabiojnr.dev",
     "github": "https://github.com/fabiojnrdev",
-    "linkedin": "https://linkedin.com/in/fabiojnrdev"
+    "linkedin": "https://linkedin.com/in/fabiojnrdev",
+    "instagram": "https://instagram.com/fabiojnr.dev"
   },
-  "projects": [
-    {
-      "title": "TalentMatch - Em produção",
-      "description": "API de um agente para restaurante, que envolve machine learning e aceleração de processos em demandas.",
-      "tags": [
-        "FastAPI",
-        "Pydantic",
-        "OpenAI API / Instructor",
-        "Pytest",
-        "Docker"
+  "locales": {
+    "pt": {
+      "meta": {
+        "title": "Fábio Júnior — Desenvolvedor Back-end | Portfólio",
+        "description": "Portfólio de Fábio Júnior — Desenvolvedor Back-end, estudante de Ciência da Computação e em busca de estágio em tecnologia."
+      },
+      "status": "Disponível para estágio · Remoto ou Teresina, PI",
+      "label": "Back-end Developer · Python & IA Aplicada",
+      "bio": "Estudante de Ciência da Computação na UniFAPI (4º período) e Técnico em Desenvolvimento de Sistemas pelo IFPI. Foco em APIs REST, Python, bancos de dados e soluções com IA aplicada, em busca da minha primeira oportunidade de estágio.",
+      "stats": [
+        { "value": "04", "label": "Projetos em destaque" },
+        { "value": "29", "label": "Repositórios GitHub" },
+        { "value": "4º", "label": "Período em CC" }
       ],
-      "url": "https://github.com/fabiojnrdev/talentmatch",
-      "demo": ""
+      "ui": {
+        "nav": {
+          "skip": "Pular para o conteúdo",
+          "projects": "Projetos",
+          "skills": "Habilidades",
+          "experience": "Trajetória",
+          "contact": "Contato",
+          "menuOpen": "Abrir menu",
+          "menuClose": "Fechar menu"
+        },
+        "hero": {
+          "ctaProjects": "Ver projetos",
+          "ctaCv": "Baixar CV (PDF)",
+          "ctaContact": "Entrar em contato"
+        },
+        "sections": {
+          "projectsTitle": { "text": "Projetos", "accent": "em Destaque", "accentFirst": false },
+          "skillsTitle": { "text": "Técnicas", "accent": "Habilidades", "accentFirst": true },
+          "skillsCount": "Stack atual",
+          "softSkillsTitle": "Como eu trabalho",
+          "expTitle": { "text": "Minha", "accent": "trajetória", "accentFirst": false },
+          "expCount": "Formação",
+          "contactTitle": { "text": "Vamos", "accent": "conversar", "accentFirst": false },
+          "contactCount": "Estágio & Contato"
+        },
+        "projects": {
+          "countSuffix": "selecionados"
+        },
+        "contact": {
+          "directEmailLabel": "Email direto",
+          "copyBtn": "Copiar email",
+          "copiedBtn": "Email copiado!",
+          "copyError": "Não foi possível copiar automaticamente.",
+          "openMailClient": "Abrir no app de email ↗"
+        },
+        "form": {
+          "heading": "Enviar mensagem",
+          "nameLabel": "Seu nome",
+          "namePlaceholder": "Ex: Ana Souza",
+          "emailLabel": "Seu email",
+          "emailPlaceholder": "voce@empresa.com",
+          "subjectLabel": "Assunto ou vaga",
+          "subjectPlaceholder": "Ex: Estágio em Back-end / Python",
+          "messageLabel": "Mensagem",
+          "messagePlaceholder": "Conte brevemente sobre a vaga, time ou processo seletivo.",
+          "submit": "Enviar mensagem",
+          "sending": "Enviando mensagem...",
+          "sent": "Mensagem enviada! Retornarei em breve.",
+          "mailtoNote": "Abrindo seu app de email com a mensagem preenchida.",
+          "error": "Falha ao enviar. Use o email direto ao lado.",
+          "hintMailto": "Dica: ao enviar, seu cliente de email será aberto. Se preferir webmail, use o botão Copiar email ao lado.",
+          "hintEndpoint": "Envio direto para a caixa de entrada."
+        },
+        "modal": {
+          "details": "Ver detalhes",
+          "highlights": "Destaques técnicos",
+          "repo": "Ver no GitHub",
+          "demo": "Demo ao vivo",
+          "close": "Fechar detalhes"
+        },
+        "footer": {
+          "note": "Feito com HTML, CSS e JS puro"
+        }
+      },
+      "projects": [
+        {
+          "title": "CustomerCare RAG",
+          "badge": "IA · RAG",
+          "description": "API de atendimento baseada em arquitetura RAG, combinando busca vetorial (pgvector), busca lexical (BM25) e reranking (Cohere Rerank) com FastAPI e LangChain.",
+          "details": "Projeto focado em recuperação aumentada por geração (RAG) para respostas contextualizadas em cenários de atendimento. Estrutura organizada em FastAPI com pipeline híbrido de busca e reranking.",
+          "highlights": [
+            "Busca híbrida unindo pgvector (semântica) e BM25 (lexical).",
+            "Reordenação de contexto com Cohere Rerank.",
+            "Orquestração com LangChain e exposição via API em FastAPI."
+          ],
+          "tags": ["FastAPI", "LangChain", "pgvector", "BM25", "Cohere Rerank"],
+          "url": "https://github.com/fabiojnrdev/customercare-rag",
+          "demo": ""
+        },
+        {
+          "title": "TalentMatch",
+          "badge": "API · IA",
+          "description": "API desenvolvida em FastAPI com agentes usando OpenAI API / Instructor e validação de dados com Pydantic, testes em Pytest e containerização com Docker.",
+          "details": "Back-end voltado à automação de demandas e processamento inteligente por meio de agentes e machine learning, estruturado com validação tipada, suíte de testes e ambiente reproduzível em Docker.",
+          "highlights": [
+            "Saídas estruturadas e validadas com OpenAI API / Instructor e Pydantic.",
+            "Testes automatizados escritos com Pytest.",
+            "Containerização com Docker para facilitar execução e deploy."
+          ],
+          "tags": ["FastAPI", "Pydantic", "OpenAI API / Instructor", "Pytest", "Docker"],
+          "url": "https://github.com/fabiojnrdev/talentmatch",
+          "demo": ""
+        },
+        {
+          "title": "API Geek Store",
+          "badge": "REST API",
+          "description": "API REST de gerenciamento para loja geek com catálogo de animes, games e mangás, construída em Python/FastAPI com interface em React.",
+          "details": "Projeto full-stack de estudo prático combinando modelagem de endpoints REST em FastAPI com consumo no front-end usando React, HTML, CSS e JavaScript.",
+          "highlights": [
+            "Operações de gerenciamento de catálogo em arquitetura REST.",
+            "Integração entre back-end Python/FastAPI e front-end em React.",
+            "Código disponível para inspeção no repositório do GitHub."
+          ],
+          "tags": ["FastAPI", "Python", "React", "JavaScript", "HTML", "CSS"],
+          "url": "https://github.com/fabiojnrdev/geek_api",
+          "demo": ""
+        },
+        {
+          "title": "Piauí — Landing Page",
+          "badge": "Front-end",
+          "description": "Landing page responsiva sobre cultura, turismo e economia do estado do Piauí, desenvolvida com React, TypeScript e Vite.",
+          "details": "Aplicação front-end criada para exercitar componentização, tipagem com TypeScript e responsividade moderna com Vite.",
+          "highlights": [
+            "Layout responsivo para diferentes tamanhos de tela.",
+            "Componentização em React com tipagem em TypeScript.",
+            "Build e desenvolvimento ágil com Vite."
+          ],
+          "tags": ["React", "TypeScript", "Vite", "HTML", "CSS"],
+          "url": "https://github.com/fabiojnrdev/piaui",
+          "demo": ""
+        }
+      ],
+      "skills": [
+        {
+          "group": "Back-end & IA Aplicada",
+          "items": [
+            { "name": "Python", "level": "Principal", "kind": "main" },
+            { "name": "FastAPI & Pydantic", "level": "Projetos", "kind": "main" },
+            { "name": "APIs REST", "level": "Prática", "kind": "" },
+            { "name": "Django", "level": "Prática", "kind": "" },
+            { "name": "LangChain / RAG", "level": "Projetos", "kind": "" },
+            { "name": "OpenAI API / Instructor", "level": "Projetos", "kind": "" }
+          ]
+        },
+        {
+          "group": "Banco de Dados & Busca",
+          "items": [
+            { "name": "PostgreSQL", "level": "Prática", "kind": "main" },
+            { "name": "pgvector", "level": "Projetos", "kind": "" },
+            { "name": "MySQL", "level": "Prática", "kind": "" },
+            { "name": "SQL", "level": "Prática", "kind": "" },
+            { "name": "BM25 & Cohere Rerank", "level": "Projetos", "kind": "" }
+          ]
+        },
+        {
+          "group": "Front-end & Web",
+          "items": [
+            { "name": "HTML5 & CSS3", "level": "Prática", "kind": "" },
+            { "name": "JavaScript", "level": "Prática", "kind": "" },
+            { "name": "React.js", "level": "Projetos", "kind": "" },
+            { "name": "TypeScript", "level": "Projetos", "kind": "" },
+            { "name": "Vite & Tailwind CSS", "level": "Prática", "kind": "" }
+          ]
+        },
+        {
+          "group": "Testes, Infra & Base",
+          "items": [
+            { "name": "Git & GitHub", "level": "Diário", "kind": "main" },
+            { "name": "Docker", "level": "Projetos", "kind": "" },
+            { "name": "Pytest", "level": "Projetos", "kind": "" },
+            { "name": "Algoritmos & Estruturas de Dados", "level": "Base CC", "kind": "" },
+            { "name": "POO", "level": "Prática", "kind": "" },
+            { "name": "Java & Spring Boot", "level": "Em estudo", "kind": "learning" },
+            { "name": "Machine Learning", "level": "Em estudo", "kind": "learning" }
+          ]
+        }
+      ],
+      "softSkills": [
+        "Comunicação clara",
+        "Trabalho em equipe (Scrum)",
+        "Resolução de problemas",
+        "Pensamento crítico",
+        "Perfil analítico",
+        "Adaptabilidade",
+        "Proatividade",
+        "Gestão de tempo"
+      ],
+      "experience": [
+        {
+          "period": "2025 — em andamento",
+          "title": "Bacharelado em Ciência da Computação",
+          "org": "UniFAPI · 4º Período",
+          "description": "Base sólida em algoritmos, estruturas de dados, programação orientada a objetos, modelagem de software e regras de negócio."
+        },
+        {
+          "period": "2023 — 2024",
+          "title": "Técnico em Desenvolvimento de Sistemas",
+          "org": "Instituto Federal do Piauí (IFPI) · Concluído",
+          "description": "Formação prática em lógica de programação, linguagens back-end e front-end, bancos de dados relacionais e metodologias ágeis com foco em Scrum."
+        },
+        {
+          "period": "2023",
+          "title": "Início no desenvolvimento web",
+          "org": "Estudo autodidata",
+          "description": "Primeiros projetos pessoais com HTML, CSS e JavaScript, evoluindo para interfaces responsivas, boas práticas e consumo de APIs."
+        }
+      ],
+      "contact": {
+        "tagline": { "text": "Aberto a oportunidades de", "accent": "estágio" },
+        "sub": "Procuro minha primeira vaga para aprender com um time experiente, entregar código bem feito e evoluir em back-end e IA aplicada."
+      }
     },
-    {
-      "title": "API Geek Store",
-      "description": "API REST simulada de gerenciamento de loja geek com produtos de animes, games e mangás.",
-      "tags": [
-        "FastAPI",
-        "Python",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React"
+    "en": {
+      "meta": {
+        "title": "Fábio Júnior — Back-end Developer | Portfolio",
+        "description": "Portfolio of Fábio Júnior — Computer Science student focused on Back-end development, Python, FastAPI, and applied AI seeking an internship."
+      },
+      "status": "Open to internships · Remote or Teresina, Brazil",
+      "label": "Back-end Developer · Python & Applied AI",
+      "bio": "Computer Science undergraduate at UniFAPI (4th semester) and Systems Development Technician graduated from IFPI. Focused on REST APIs, Python, databases, and applied AI — looking for my first software engineering internship.",
+      "stats": [
+        { "value": "04", "label": "Featured projects" },
+        { "value": "29", "label": "GitHub repositories" },
+        { "value": "4th", "label": "CS semester" }
       ],
-      "url": "https://github.com/fabiojnrdev/geek_api",
-      "demo": ""
+      "ui": {
+        "nav": {
+          "skip": "Skip to content",
+          "projects": "Projects",
+          "skills": "Skills",
+          "experience": "Background",
+          "contact": "Contact",
+          "menuOpen": "Open menu",
+          "menuClose": "Close menu"
+        },
+        "hero": {
+          "ctaProjects": "View projects",
+          "ctaCv": "Download Resume (PDF)",
+          "ctaContact": "Get in touch"
+        },
+        "sections": {
+          "projectsTitle": { "text": "Featured", "accent": "Projects", "accentFirst": false },
+          "skillsTitle": { "text": "Skills", "accent": "Technical", "accentFirst": true },
+          "skillsCount": "Current stack",
+          "softSkillsTitle": "How I work",
+          "expTitle": { "text": "My", "accent": "background", "accentFirst": false },
+          "expCount": "Education",
+          "contactTitle": { "text": "Let's", "accent": "talk", "accentFirst": false },
+          "contactCount": "Internship & Contact"
+        },
+        "projects": {
+          "countSuffix": "selected"
+        },
+        "contact": {
+          "directEmailLabel": "Direct email",
+          "copyBtn": "Copy email",
+          "copiedBtn": "Email copied!",
+          "copyError": "Could not copy automatically.",
+          "openMailClient": "Open email app ↗"
+        },
+        "form": {
+          "heading": "Send a message",
+          "nameLabel": "Your name",
+          "namePlaceholder": "e.g. Jane Doe",
+          "emailLabel": "Your email",
+          "emailPlaceholder": "you@company.com",
+          "subjectLabel": "Subject or role",
+          "subjectPlaceholder": "e.g. Back-end / Python Internship",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Briefly tell me about the internship, team, or hiring process.",
+          "submit": "Send message",
+          "sending": "Sending message...",
+          "sent": "Message sent! I will get back to you soon.",
+          "mailtoNote": "Opening your email app with the pre-filled message.",
+          "error": "Failed to send. Please use the direct email on the left.",
+          "hintMailto": "Note: submitting opens your email app. If you use webmail, click Copy email instead.",
+          "hintEndpoint": "Delivered directly to my inbox."
+        },
+        "modal": {
+          "details": "View details",
+          "highlights": "Technical highlights",
+          "repo": "View on GitHub",
+          "demo": "Live demo",
+          "close": "Close details"
+        },
+        "footer": {
+          "note": "Built with vanilla HTML, CSS & JS"
+        }
+      },
+      "projects": [
+        {
+          "title": "CustomerCare RAG",
+          "badge": "AI · RAG",
+          "description": "Customer support API built with RAG architecture, combining vector search (pgvector), lexical search (BM25), and reranking (Cohere Rerank) with FastAPI and LangChain.",
+          "details": "Project focused on Retrieval-Augmented Generation (RAG) for grounded customer support responses, structured in FastAPI with a hybrid retrieval and reranking pipeline.",
+          "highlights": [
+            "Hybrid search combining pgvector (semantic) and BM25 (lexical).",
+            "Context reranking powered by Cohere Rerank.",
+            "Pipeline orchestration with LangChain exposed via FastAPI."
+          ],
+          "tags": ["FastAPI", "LangChain", "pgvector", "BM25", "Cohere Rerank"],
+          "url": "https://github.com/fabiojnrdev/customercare-rag",
+          "demo": ""
+        },
+        {
+          "title": "TalentMatch",
+          "badge": "API · AI",
+          "description": "FastAPI service with AI agents powered by OpenAI API / Instructor, data validation with Pydantic, Pytest test coverage, and Docker containerization.",
+          "details": "Back-end API built for workflow automation and intelligent request processing, featuring typed validation, automated tests, and reproducible Docker setup.",
+          "highlights": [
+            "Structured outputs validated with OpenAI API / Instructor and Pydantic.",
+            "Automated testing suite written with Pytest.",
+            "Dockerized environment for reproducible runs."
+          ],
+          "tags": ["FastAPI", "Pydantic", "OpenAI API / Instructor", "Pytest", "Docker"],
+          "url": "https://github.com/fabiojnrdev/talentmatch",
+          "demo": ""
+        },
+        {
+          "title": "API Geek Store",
+          "badge": "REST API",
+          "description": "REST API for managing a geek store catalog (anime, games, manga), built with Python/FastAPI and a React front-end.",
+          "details": "Practical full-stack study project combining REST endpoint modeling in FastAPI with a React, HTML, CSS, and JavaScript web interface.",
+          "highlights": [
+            "Catalog management endpoints following REST conventions.",
+            "Python/FastAPI back-end integrated with a React front-end.",
+            "Source code available on GitHub."
+          ],
+          "tags": ["FastAPI", "Python", "React", "JavaScript", "HTML", "CSS"],
+          "url": "https://github.com/fabiojnrdev/geek_api",
+          "demo": ""
+        },
+        {
+          "title": "Piauí — Landing Page",
+          "badge": "Front-end",
+          "description": "Responsive landing page showcasing the culture, tourism, and economy of Piauí (Brazil), built with React, TypeScript, and Vite.",
+          "details": "Front-end project built to practice component design, TypeScript typing, and responsive layouts with Vite.",
+          "highlights": [
+            "Responsive layout across mobile and desktop viewports.",
+            "Typed React components using TypeScript.",
+            "Fast development and bundling with Vite."
+          ],
+          "tags": ["React", "TypeScript", "Vite", "HTML", "CSS"],
+          "url": "https://github.com/fabiojnrdev/piaui",
+          "demo": ""
+        }
+      ],
+      "skills": [
+        {
+          "group": "Back-end & Applied AI",
+          "items": [
+            { "name": "Python", "level": "Core", "kind": "main" },
+            { "name": "FastAPI & Pydantic", "level": "Projects", "kind": "main" },
+            { "name": "REST APIs", "level": "Hands-on", "kind": "" },
+            { "name": "Django", "level": "Hands-on", "kind": "" },
+            { "name": "LangChain / RAG", "level": "Projects", "kind": "" },
+            { "name": "OpenAI API / Instructor", "level": "Projects", "kind": "" }
+          ]
+        },
+        {
+          "group": "Databases & Retrieval",
+          "items": [
+            { "name": "PostgreSQL", "level": "Hands-on", "kind": "main" },
+            { "name": "pgvector", "level": "Projects", "kind": "" },
+            { "name": "MySQL", "level": "Hands-on", "kind": "" },
+            { "name": "SQL", "level": "Hands-on", "kind": "" },
+            { "name": "BM25 & Cohere Rerank", "level": "Projects", "kind": "" }
+          ]
+        },
+        {
+          "group": "Front-end & Web",
+          "items": [
+            { "name": "HTML5 & CSS3", "level": "Hands-on", "kind": "" },
+            { "name": "JavaScript", "level": "Hands-on", "kind": "" },
+            { "name": "React.js", "level": "Projects", "kind": "" },
+            { "name": "TypeScript", "level": "Projects", "kind": "" },
+            { "name": "Vite & Tailwind CSS", "level": "Hands-on", "kind": "" }
+          ]
+        },
+        {
+          "group": "Testing, Infra & CS Core",
+          "items": [
+            { "name": "Git & GitHub", "level": "Daily", "kind": "main" },
+            { "name": "Docker", "level": "Projects", "kind": "" },
+            { "name": "Pytest", "level": "Projects", "kind": "" },
+            { "name": "Algorithms & Data Structures", "level": "CS Core", "kind": "" },
+            { "name": "OOP", "level": "Hands-on", "kind": "" },
+            { "name": "Java & Spring Boot", "level": "Learning", "kind": "learning" },
+            { "name": "Machine Learning", "level": "Learning", "kind": "learning" }
+          ]
+        }
+      ],
+      "softSkills": [
+        "Clear communication",
+        "Teamwork (Scrum)",
+        "Problem solving",
+        "Critical thinking",
+        "Analytical mindset",
+        "Adaptability",
+        "Proactivity",
+        "Time management"
+      ],
+      "experience": [
+        {
+          "period": "2025 — present",
+          "title": "B.Sc. in Computer Science",
+          "org": "UniFAPI · 4th Semester",
+          "description": "Strong foundation in algorithms, data structures, object-oriented programming, software design, and business rules."
+        },
+        {
+          "period": "2023 — 2024",
+          "title": "Technical Degree in Systems Development",
+          "org": "Federal Institute of Piauí (IFPI) · Completed",
+          "description": "Hands-on training in programming logic, back-end and front-end languages, relational databases, and agile practices with Scrum."
+        },
+        {
+          "period": "2023",
+          "title": "Started web development",
+          "org": "Self-taught",
+          "description": "First personal projects with HTML, CSS, and JavaScript, progressing into responsive UIs, clean practices, and API integration."
+        }
+      ],
+      "contact": {
+        "tagline": { "text": "Open to software", "accent": "internships" },
+        "sub": "Looking for my first opportunity to learn alongside an experienced team, ship reliable code, and grow in back-end and applied AI."
+      }
     },
-    {
-      "title": "CustomerCare RAG - Em produção",
-      "description": "Plataforma de acompanhamento de treinos e nutrição. Back-end em Java com Spring Boot, autenticação JWT, API REST completa. Front-end em React com dashboards e gráficos de evolução. Banco PostgreSQL com relatórios semanais automáticos.",
-      "tags": [
-        "FastAPI",
-        "LangChain",
-        "pgvector",
-        "BM25",
-        "Cohere Rerank"
-      ],
-      "url": "https://github.com/fabiojnrdev/customercare-rag",
-      "demo": ""
-    },
-    {
-      "title": "Piauí - Landing Page",
-      "description": "Meu projeto que representa o estado do Piauí, com informações sobre cultura, turismo e economia. Desenvolvido com Vite e React.js, mostrando força no front-end e no desenvolvimento web moderno e responsivo.",
-      "tags": [
-        "Vite",
-        "TypeScript",
-        "React",
-        "HTML",
-        "CSS"
-      ],
-      "url": "https://github.com/fabiojnrdev/piaui",
-      "demo": ""
-    }
-  ],
   "skills": [
     {
       "group": "Frontend",
@@ -245,4 +624,6 @@
       "description": "Primeiros projetos pessoais com HTML, CSS e JavaScript. Construção de interfaces responsivas e aprendizado de boas práticas."
     }
   ]
+  }
+
 }
